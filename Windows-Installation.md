@@ -8,7 +8,9 @@ You need check these commands below in a new opened command prompt  (press Menu-
 git
 node
 npm
+pio 
 ```
+pio is optional, [PlatformIO troubleshooting](../PlatformIO)
 ### Installation
 #### In the same console
 instead `sudo npm -g i marlin-conf` type
