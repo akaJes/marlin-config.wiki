@@ -1,0 +1,15 @@
+- [ ] select env from platformio.ini
+- [ ] create boards list from boards.h
+- [ ] add git pull to tags list
+- [ ] move saving to progress
+- [ ] remove text "Release:"
+- [ ] title for window when upload button pressed
+- [ ] change consoles button hint
+* Electron
+  - [x] open external in electron
+  - [ ] notification image issue
+  - [ ] serialport for other platforms/arch
+  - [ ] remove port selector to open window in browser
+  - [ ] open Issue in browser
+  - [ ] list for last opened
+  - [ ] progress for cloning process
