@@ -1,5 +1,5 @@
 - [ ] select env from platformio.ini
-- [ ] create boards list from boards.h
+- [x] create boards list from boards.h
 - [x] add git fetch to tags list
 - [x] move a properties save status to progress
 - [x] remove text "Release:"
@@ -8,8 +8,8 @@
 * Electron
   - [x] open external in electron
   - [ ] notification image issue
-  - [ ] serialport for other platforms/arch
+  - [ ] serialport for other platforms/arch (Windows ready)
   - [x] remove from port selector a browser window opening
-  - [ ] open Issue in browser
+  - [x] open Issue in browser
   - [ ] list for last opened
   - [ ] progress for cloning process
