@@ -5,6 +5,11 @@
 - [x] remove text "Release:"
 - [ ] title for window when upload button pressed
 - [x] change consoles button hint
+- [ ] editor
+- [ ] grouped defines
+* Console
+  - [ ] G/M hints (typeahead)
+  - [ ] instant port speed change
 * Electron
   - [x] open external in electron
   - [ ] notification image issue
