@@ -1,3 +1,4 @@
+# If You opent this page and don't understand how to install - just download binaries https://github.com/akaJes/marlin-config/releases
 ###  Dependencies
 [git](https://git-scm.com/downloads), [node.js](https://nodejs.org/en/download/), optional [PlatformIO](http://docs.platformio.org/en/latest/installation.html)
 
